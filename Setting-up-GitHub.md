@@ -1,4 +1,4 @@
-## For organization members
+## For users
 
 1. [Create](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi4uqOOgLTWAhVBxoMKHWaODKwQFggoMAA&url=https%3A%2F%2Fgithub.com%2Fjoin&usg=AFQjCNF6nezHQWX1hKwEFQVYRrUheS9_Ig) a GitHub account, specifying your NOAA email address when asked – if you already have an account, login and proceed to step 2
 2. Go to your [settings](https://github.com/settings) and make some changes in each of the tabs on the left side:
@@ -15,7 +15,7 @@
     5. SSH and GPG keys:
         1. Obtain your public SSH key (command: cat ~/.ssh/id_rsa.pub), then click New SSH key and paste in your key (you can put a title, like "CPC Linux machine", if you want).
 
-## For organization owner
+## For organization owners
 
 1. [Create a new org](https://github.com/organizations/new)
 2. Go to Settings and make some changes:

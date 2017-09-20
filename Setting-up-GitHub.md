@@ -21,7 +21,7 @@
 2. Go to Settings and make some changes:
     1. Member privileges:
         1. Uncheck *repository creation*, *deletion*, and *visibility change* options
-        2. Set *default repository permission* to Write
+        2. Set *default repository permission* to Read
     2. Emails:
         1. Add your NOAA email address
     3. Security:

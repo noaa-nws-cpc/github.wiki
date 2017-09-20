@@ -1,5 +1,3 @@
-# Steps to Using GitHub
-
 ## For organization members
 
 1. [Create](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi4uqOOgLTWAhVBxoMKHWaODKwQFggoMAA&url=https%3A%2F%2Fgithub.com%2Fjoin&usg=AFQjCNF6nezHQWX1hKwEFQVYRrUheS9_Ig) a GitHub account, specifying your NOAA email address when asked – if you already have an account, login and proceed to step 2
